@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2><Delete Account></h2>
+    <form action="/delete/{{acc_no}}" method="GET">
+        <p>Are you sure you want to delete account {{acc_no}}?</p>
+        <button type="submit">Yes, Delete Account</button>
+    </form>
+    <button onclick="window.location.href='/dashboard/{{acc_no}}'">Cancel</button>
+</body>
+</html>
